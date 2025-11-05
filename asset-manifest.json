@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/My-Movie-Lister/static/css/main.1d188481.css",
+    "main.js": "/My-Movie-Lister/static/js/main.50f85a1d.js",
+    "index.html": "/My-Movie-Lister/index.html",
+    "main.1d188481.css.map": "/My-Movie-Lister/static/css/main.1d188481.css.map",
+    "main.50f85a1d.js.map": "/My-Movie-Lister/static/js/main.50f85a1d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1d188481.css",
+    "static/js/main.50f85a1d.js"
+  ]
+}
